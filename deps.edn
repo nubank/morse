@@ -1,14 +1,14 @@
 {:deps
- {cljfmt/cljfmt {:mvn/version "0.8.0" :exclusions [org.clojure/clojurescript]}
-  org.clojure/core.async {:mvn/version "1.5.648"}
-  org.clojure/clojure {:mvn/version "1.11.1"}
+ {cljfmt/cljfmt {:mvn/version "0.9.2" :exclusions [org.clojure/clojurescript]}
+  org.clojure/core.async {:mvn/version "1.9.865"}
+  org.clojure/clojure {:mvn/version "1.12.7"}
   io.github.clojure/data.alpha.replicant-client {:git/tag "v2023.04.20.01" :git/sha "bcabb7b"}
   org.openjfx/javafx-fxml     {:mvn/version "19.0.2.1"}
   org.openjfx/javafx-controls {:mvn/version "19.0.2.1"}
   org.openjfx/javafx-swing    {:mvn/version "19.0.2.1"}
   org.openjfx/javafx-base     {:mvn/version "19.0.2.1"}
   org.openjfx/javafx-web      {:mvn/version "19.0.2.1"}
-  org.yaml/snakeyaml {:mvn/version "1.23"}}
+  org.yaml/snakeyaml {:mvn/version "2.7"}}
  :paths ["src" "resources"]
  :aliases
  {:dev {:extra-deps {io.github.clojure/data.alpha.replicant-client {:local/root "../data.alpha.replicant-client"}}
